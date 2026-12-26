@@ -120,13 +120,13 @@
     },
     {
       "Path": "docs/history/1.3.9/original-archive-index.json",
-      "Bytes": 1125,
-      "Sha256": "8FF0BDB0893CF226F2C04869E44CD57437DDD49549B1950FEBCDF4B2E3796099"
+      "Bytes": 1105,
+      "Sha256": "7AD437B85808F9314490726860C0B08DE09B81181CDB1FC69CD9B89ADA7742AE"
     },
     {
       "Path": "docs/history/1.3.9/original-cleanup-summary.json",
-      "Bytes": 560,
-      "Sha256": "E143AEB30868B70A6556BFC2AE2E070E9A83E2859E18D8F7393938336AB180D3"
+      "Bytes": 555,
+      "Sha256": "216B164B380E1A24F8A45F183424BB463F62B364C5312876A9692366B719EDE5"
     },
     {
       "Path": "docs/history/1.3.9/original-evidence-index.json",
@@ -155,8 +155,8 @@
     },
     {
       "Path": "docs/history/1.3.9/README.md",
-      "Bytes": 3997,
-      "Sha256": "16EC7BD97179D0FD852BE719601101CBBA8FF4225E2697716DA619CB26A5ED6D"
+      "Bytes": 3994,
+      "Sha256": "276F5ACFF9B01EEE034B9D8A5EF43A20292FF81CAB8C60959EB48C64D1A7DB7E"
     },
     {
       "Path": "docs/history/1.3.9/receipts/acceptance-results.json",
@@ -165,8 +165,8 @@
     },
     {
       "Path": "docs/history/1.3.9/receipts/controller-results.json",
-      "Bytes": 114471,
-      "Sha256": "ECD39F2AE2C692AD920BE2DF4D44CE176A70A0FF2BD9DF97DAC5285E2B0B8B66"
+      "Bytes": 114466,
+      "Sha256": "F263CC419A6BFA04FAE3B5EF21C9325A901DB106A7F3FBCC6BFD9518987A9577"
     },
     {
       "Path": "docs/history/1.3.9/receipts/current-validation.json",
@@ -200,8 +200,8 @@
     },
     {
       "Path": "docs/history/1.3.9/RECONCILIATION.json",
-      "Bytes": 15102130,
-      "Sha256": "AF13C1860BE922B5DF913E672B9A006CAAE3A4D75F450858A56B7D6C3EBE9297"
+      "Bytes": 15017825,
+      "Sha256": "2B204271E236E7EA47ECB3D69CEB84EB4211E1ED35ECE8474025336418B409A8"
     },
     {
       "Path": "docs/history/1.3.9/RUNTIME-README.md",
@@ -260,8 +260,8 @@
     },
     {
       "Path": "docs/history/1.3.9/VALIDATION.md",
-      "Bytes": 4057,
-      "Sha256": "4C240BFF8D6D08DD6503E543C0B338E1D411586A2DF91B6681DEA2A61500A475"
+      "Bytes": 4042,
+      "Sha256": "40817F78CCEE1F4E7A2870A297D1145371B5F4D8063807878C5595A14463E84A"
     },
     {
       "Path": "docs/history/1.3.9/WINDOWS-ACCEPTANCE.md",
