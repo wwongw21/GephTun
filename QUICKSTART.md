@@ -3,13 +3,17 @@
 From the repository root, run these commands in PowerShell 7.
 
 ```powershell
+pwsh -NoProfile -File ./Check-Source.Tests.ps1
 pwsh -NoProfile -File ./Check-Source.ps1
 pwsh -NoProfile -File ./GephTun/tests/Verify-IdentityCandidate.Tests.ps1
 ```
 
-The first command runs the strict source verifier before the isolated controller suite.
-Use `-VerifyPackage` for integrity verification alone. The second command checks
-the receipt and package verifier with temporary fixtures.
+The first command tests the root checker against temporary fixtures.
+The checker validates the documented manifest digest, package files and
+external compile receipt before loading any candidate scripts. It then runs
+the package verifier and isolated controller suite. Use `-VerifyPackage` to
+skip the controller suite. Run the last command only after the checker
+passes. It exercises the receipt and package verifier with temporary fixtures.
 
 ## Source history
 
